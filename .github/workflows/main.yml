@@ -1,8 +1,5 @@
 name: Aptiks Kotlin build
-on:
-  workflow_dispatch:
-  push:
-    paths: ['.github/workflows/build.yml', 'aptiks-kotlin*.zip']
+on: [push, workflow_dispatch]
 
 permissions:
   contents: write
@@ -39,4 +36,4 @@ jobs:
         if: success() || failure()
         with:
           name: aptiks-apk
-          path: aptiks-kotlin/android/app/build/outputs/apk/debug/app-debug.apk￼Enter
+          path: aptiks-kotlin/android/app/build/outputs/apk/debug/app-debug.apk
