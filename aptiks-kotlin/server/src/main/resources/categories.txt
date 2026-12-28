@@ -1,0 +1,390 @@
+#animals|Animals
+lion
+tiger
+elephant
+giraffe
+zebra
+gorilla
+chimpanzee
+kangaroo
+koala
+panda
+polar bear
+grizzly bear
+wolf
+fox
+deer
+moose
+elk
+bison
+buffalo
+rhino|rhinoceros
+hippo|hippopotamus
+cheetah
+leopard
+jaguar
+hyena
+meerkat
+otter
+beaver
+raccoon
+squirrel
+rabbit
+hare
+hedgehog
+bat
+camel
+llama
+alpaca
+horse
+donkey
+pig
+cow
+sheep
+goat
+chicken
+duck
+goose
+turkey
+peacock
+ostrich
+penguin
+flamingo
+parrot
+eagle
+hawk
+falcon
+owl
+crow
+raven
+sparrow
+pigeon
+swan
+pelican
+woodpecker
+crocodile
+alligator
+snake
+cobra
+python
+viper
+lizard
+gecko
+iguana
+chameleon
+turtle
+tortoise
+frog
+toad
+salamander
+shark
+whale
+dolphin
+orca
+seal
+walrus
+octopus
+squid
+jellyfish
+starfish
+crab
+lobster
+shrimp
+clam
+oyster
+snail
+spider
+scorpion
+ant
+bee
+wasp
+butterfly
+moth
+beetle
+grasshopper
+cricket
+dragonfly
+mosquito
+fly
+cat
+dog
+wolverine
+sloth
+armadillo
+anteater
+platypus
+bat ray|stingray
+mole
+mouse
+rat
+#presidents|US Presidents
+george washington|washington
+john adams
+thomas jefferson|jefferson
+james madison|madison
+james monroe|monroe
+john quincy adams
+andrew jackson|jackson
+martin van buren|van buren
+william henry harrison
+john tyler|tyler
+james k polk|james polk|polk
+zachary taylor|taylor
+millard fillmore|fillmore
+franklin pierce|pierce
+james buchanan|buchanan
+abraham lincoln|lincoln
+andrew johnson
+ulysses s grant|ulysses grant|grant
+rutherford b hayes|rutherford hayes|hayes
+james a garfield|james garfield|garfield
+chester a arthur|chester arthur|arthur
+grover cleveland|cleveland
+benjamin harrison
+william mckinley|mckinley
+theodore roosevelt|teddy roosevelt
+william howard taft|taft
+woodrow wilson|wilson
+warren g harding|warren harding|harding
+calvin coolidge|coolidge
+herbert hoover|hoover
+franklin d roosevelt|franklin roosevelt|fdr
+harry s truman|harry truman|truman
+dwight d eisenhower|dwight eisenhower|eisenhower|ike
+john f kennedy|john kennedy|jfk
+lyndon b johnson|lyndon johnson|lbj
+richard nixon|nixon
+gerald ford|ford
+jimmy carter|carter
+ronald reagan|reagan
+george h w bush|george bush sr|bush sr
+bill clinton|clinton
+george w bush|george bush jr|bush jr
+barack obama|obama
+donald trump|trump
+joe biden|joseph biden|biden
+#countries|Countries
+afghanistan
+albania
+algeria
+andorra
+angola
+argentina
+armenia
+australia
+austria
+azerbaijan
+bahamas
+bahrain
+bangladesh
+barbados
+belarus
+belgium
+belize
+benin
+bhutan
+bolivia
+bosnia|bosnia and herzegovina
+botswana
+brazil
+brunei
+bulgaria
+burkina faso
+burundi
+cambodia
+cameroon
+canada
+chad
+chile
+china
+colombia
+comoros
+congo
+costa rica
+croatia
+cuba
+cyprus
+czech republic|czechia
+denmark
+djibouti
+dominica
+dominican republic
+ecuador
+egypt
+el salvador
+eritrea
+estonia
+eswatini|swaziland
+ethiopia
+fiji
+finland
+france
+gabon
+gambia
+georgia
+germany
+ghana
+greece
+grenada
+guatemala
+guinea
+guyana
+haiti
+honduras
+hungary
+iceland
+india
+indonesia
+iran
+iraq
+ireland
+israel
+italy
+jamaica
+japan
+jordan
+kazakhstan
+kenya
+kiribati
+kuwait
+kyrgyzstan
+laos
+latvia
+lebanon
+lesotho
+liberia
+libya
+liechtenstein
+lithuania
+luxembourg
+madagascar
+malawi
+malaysia
+maldives
+mali
+malta
+mauritania
+mauritius
+mexico
+moldova
+monaco
+mongolia
+montenegro
+morocco
+mozambique
+myanmar|burma
+namibia
+nauru
+nepal
+netherlands|holland
+new zealand
+nicaragua
+niger
+nigeria
+north korea
+north macedonia|macedonia
+norway
+oman
+pakistan
+palau
+panama
+papua new guinea
+paraguay
+peru
+philippines
+poland
+portugal
+qatar
+romania
+russia
+rwanda
+samoa
+san marino
+saudi arabia
+senegal
+serbia
+seychelles
+sierra leone
+singapore
+slovakia
+slovenia
+solomon islands
+somalia
+south africa
+south korea|korea
+south sudan
+spain
+sri lanka
+sudan
+suriname
+sweden
+switzerland
+syria
+taiwan
+tajikistan
+tanzania
+thailand
+togo
+tonga
+trinidad and tobago|trinidad
+tunisia
+turkey
+turkmenistan
+tuvalu
+uganda
+ukraine
+united arab emirates|uae
+united kingdom|uk|britain|great britain
+united states|usa|us|america|united states of america
+uruguay
+uzbekistan
+vanuatu
+vatican city|vatican
+venezuela
+vietnam
+yemen
+zambia
+zimbabwe
+#fastfood|Fast Food Chains
+mcdonalds|mcdonald's
+burger king
+wendys|wendy's
+kfc|kentucky fried chicken
+taco bell
+subway
+pizza hut
+dominos|domino's
+papa johns|papa john's
+chick fil a|chickfila|chick-fil-a
+popeyes
+arbys|arby's
+sonic
+dairy queen
+chipotle
+five guys
+in n out|in-n-out
+shake shack
+jack in the box
+carls jr|carl's jr
+hardees|hardee's
+little caesars|little caesar's
+panda express
+panera bread|panera
+starbucks
+dunkin|dunkin' donuts|dunkin donuts
+krispy kreme
+white castle
+culvers|culver's
+whataburger
+el pollo loco
+long john silvers|long john silver's
+checkers
+rally’s|rallys
+zaxbys|zaxby's
+wingstop
+raising canes|raising cane's
+del taco
+qdoba
+moes southwest grill|moe's
+jimmy johns|jimmy john's
+firehouse subs
