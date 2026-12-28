@@ -1,4 +1,5 @@
-herename: Aptiks Kotlin build
+name: Aptiks Kotlin build
+
 on:
   workflow_dispatch:
   push:
